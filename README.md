@@ -1,8 +1,14 @@
-- 👋 Hi, I’m @mich-47
-- 👀 I’m interested in - Embedded systems and game modding
-- 🌱 I’m currently learning - Java 
-- 💞️ I’m looking to collaborate on - Most things pertaining to my interests
-- 📫 How to reach me - mich_47 on discord
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I started coding using LUA for a game called Garry's Mod back in 2012
-- Languages I have used before - Python, C++, C#, LUA, SQL, HTML/CSS, Java(WIP)
+# Hi there, I'm Mich! 👋
+
+**Engineering Professional | Systems Developer | Embedded Systems Enthusiast**
+
+I'm an engineering professional based in the UK with a deep passion for embedded systems, game modding, and building robust backend infrastructure. My coding journey actually started way back in 2012, writing LUA scripts for servers in a game called Garry's Mod, and I've been breaking (and fixing) code ever since.
+
+### 🛠️ Tech Stack & Languages
+* **Languages:** C#, C++, Python, Java, LUA, SQL
+* **Web:** HTML/CSS, Javascript
+* **Interests:** Embedded Systems, Game Modding, Server Development/Hosting
+
+### 🚀 What I'm Up To
+* 🌱 Currently expanding my knowledge of enterprise-grade backend (.NET)
+* 🔭 Looking to collaborate on embedded systems or game server projects.
