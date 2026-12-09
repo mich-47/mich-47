@@ -1,14 +1,12 @@
-# Hi there, I'm Mich! 👋
+# Michael Urquhart
 
-**Engineering Professional | Systems Developer | Embedded Systems Enthusiast**
+Second-year BEng Robotics and Artificial Intelligence student at the University of Hertfordshire, after two years of general engineering at the University of York.
 
-I'm an engineering professional based in the UK with a deep passion for embedded systems, game modding, and building robust backend infrastructure. My coding journey actually started way back in 2012, writing LUA scripts for servers in a game called Garry's Mod, and I've been breaking (and fixing) code ever since.
+I mostly build embedded and automation projects: microcontroller systems and Python tools that get rid of repetitive work.
 
-### 🛠️ Tech Stack & Languages
-* **Languages:** C#, C++, Python, Java, LUA, SQL
-* **Web:** HTML/CSS, Javascript
-* **Interests:** Embedded Systems, Game Modding, Server Development/Hosting
+I started programming in 2012 writing Lua for Garry's Mod servers, and I still host game servers for fun.
 
-### 🚀 What I'm Up To
-* 🌱 Currently expanding my knowledge of enterprise-grade backend (.NET)
-* 🔭 Looking to collaborate on embedded systems or game server projects.
+**Languages:** C++, Python, C#, Java, Lua, SQL
+**Tools:** Linux, Git
+
+More detail and write-ups: [michaelurquhart.dev](https://michaelurquhart.dev)
